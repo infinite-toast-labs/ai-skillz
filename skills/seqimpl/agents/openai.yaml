@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sequential Implementation"
+  short_description: "Run fresh Codex workers one task at a time"
+  default_prompt: "Use $seqimpl to implement this task list sequentially with fresh workers and a summary log."
