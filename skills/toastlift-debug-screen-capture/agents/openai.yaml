@@ -1,0 +1,4 @@
+interface:
+  display_name: "ToastLift Debug Screen Capture"
+  short_description: "Capture ToastLift AppReveal debug screens"
+  default_prompt: "Use $toastlift-debug-screen-capture to capture ToastLift AppReveal MCP screenshots."
